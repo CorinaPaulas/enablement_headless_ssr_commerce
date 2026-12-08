@@ -11,9 +11,7 @@ export const headerCategories = [
   { label: "Paddleboards", query: "Stand Up Paddleboards" },
   { label: "Kayaks & Canoes", query: "Canoes & Kayaks" },
   { label: "Surf", query: "Surfboards" },
-  { label: "Wetsuits", query: "Wetsuits" },
-  { label: "Clothing", query: "Clothing" },
-  { label: "Shoes & Sandals", query: "Shoes & Sandals" },
+
   { label: "Games & Toys", query: "Games & Toys" },
 ];
 
@@ -21,8 +19,6 @@ export const headerCategories = [
 export const topCategories = [
   { label: "Skis & Boards", query: "Skis & Boards", blurb: "Paddleboards, surfboards, wakeboards" },
   { label: "Canoes & Kayaks", query: "Canoes & Kayaks", blurb: "Kayaks, canoes, paddles" },
-  { label: "Clothing", query: "Clothing", blurb: "Rashguards, swimwear, tees" },
-  { label: "Shoes & Sandals", query: "Shoes & Sandals", blurb: "Water shoes and sandals" },
-  { label: "Accessories", query: "Accessories", blurb: "Bags, wetsuits, towels" },
+  { label: "Accessories", query: "Accessories", blurb: "Bags, towels" },
   { label: "Games & Toys", query: "Games & Toys", blurb: "Floats, tubes, beach games" },
 ];
