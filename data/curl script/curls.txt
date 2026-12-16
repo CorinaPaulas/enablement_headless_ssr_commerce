@@ -1,0 +1,52 @@
+// Update the values from your org
+
+export ACCESS_TOKEN='<your access token>'
+export ORG_ID='<your org id>'
+export SOURCE_ID='<your source id>'
+
+// Open a Stream
+
+curl -sS -X POST \
+  "https://api.cloud.coveo.com/push/v1/organizations/$ORG_ID/sources/$SOURCE_ID/stream/open" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json"
+
+//  or The response contains streamId, uploadUri and fileId. Save the first two (this uses jq):
+
+
+RESP=$(curl -sS -X POST \
+  "https://api.cloud.coveo.com/push/v1/organizations/$ORG_ID/sources/$SOURCE_ID/stream/open" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json")
+export STREAM_ID=$(echo "$RESP" | jq -r .streamId)
+export UPLOAD_URI=$(echo "$RESP" | jq -r .uploadUri)
+
+// Push Data (Upload to File Container)
+
+curl -sS -X PUT "$UPLOAD_URI" \
+  -H "x-amz-server-side-encryption: AES256" \
+  -H "Content-Type: application/octet-stream" \
+  --data-binary @products.json
+/**  
+'{
+  "addOrUpdate": [
+    {
+      "documentId": "product://sample-sku-001",
+      "objecttype": "Product",
+      "ec_name": "Sample product",
+      "ec_product_id": "sample-sku-001"
+    }
+  ]
+}' */
+
+
+// Close the Stream
+
+
+curl -sS -X POST \
+  "https://api.cloud.coveo.com/push/v1/organizations/$ORG_ID/sources/$SOURCE_ID/stream/$STREAM_ID/close" \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json"

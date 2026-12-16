@@ -1,0 +1,1812 @@
+{
+ "addOrUpdate": [
+  {
+   "documentId": "product://ADSTW_08CA_GY",
+   "special_features": "Lightweight Construction",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Women/Street Wear/ADSTW_08CA_GY/f64b480d8891_top_right.webp"
+   ],
+   "variant_sizes": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 95.99,
+   "environmental_impact": "Eco-Friendly Materials",
+   "shoe_type": "Sneakers",
+   "durability": "Impact-Resistant Sole",
+   "permanentid": "ADSTW_08CA_GY",
+   "promo_price_rider": 113.99,
+   "sole_type": "Rubber Sole",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/aa-8",
+   "items_included": "Pair of Shoes;Extra Laces;Dust Bag",
+   "ec_brand": "Adidas",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Apparel & Accessories > Shoes",
+   "material": "Knit Fabric",
+   "promo_price_chaser": 107.99,
+   "certification": "ISO Certified;CE Certified",
+   "style": "Sporty",
+   "closure_type": "Lace-Up",
+   "toe_design": "Round Toe",
+   "use_case": "Everyday Wear",
+   "adjustability": "Lace-Up",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "breathability": "Airflow Technology",
+   "arch_support": "Medium Arch",
+   "portability": "Travel-Friendly",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Women/Street Wear/ADSTW_08CA_GY/f64b480d8891_top_right.webp"
+   ],
+   "flexibility": "High Flex",
+   "markets": [
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Fashion Enthusiasts",
+   "weight": "Lightweight",
+   "safety_features": "Non-Slip Sole",
+   "ec_item_group_id": "ADSTW_08CA",
+   "warranty": "1 year limited warranty",
+   "ec_promo_price": 119.99,
+   "product_size": "7",
+   "gender": "Women",
+   "ec_name": "UrbanStride",
+   "ec_description": "<p>Step out in style with UrbanStride, the ultimate choice for fashion enthusiasts. Perfect for everyday wear, these sneakers offer unparalleled comfort and support with their medium arch construction and lightweight design. Crafted from eco-friendly knit fabric, UrbanStride ensures breathability with advanced airflow technology, keeping your feet fresh all day long.</p><p>The secure lace-up closure and high-flex sole provide a snug fit and flexibility, while the non-slip rubber sole ensures safety on various surfaces. Available in Black, Gray, and Pink, UrbanStride matches your style effortlessly. Each pair includes extra laces and a dust bag for added convenience. With ISO and CE certifications, these sneakers combine fashion with durability and reliability. Experience the fusion of sporty elegance and streetwear with UrbanStride!</p><p>Features:</p><ul><li>Eco-Friendly Knit Fabric</li><li>Airflow Technology for Breathability</li><li>Impact-Resistant Sole</li><li>High Flexibility</li><li>Non-Slip Rubber Sole</li><li>Lightweight Construction</li><li>Available Colors: Black, Gray, Pink</li><li>Included: Extra Laces, Dust Bag</li><li>1 Year Limited Warranty</li></ul>",
+   "ec_shortdesc": "UrbanStride sneakers offer unparalleled comfort and eco-friendly breathability for everyday wear. Perfect for fashion enthusiasts, these lightweight shoes ensure style and safety on any surface.",
+   "ec_category": [
+    "Shoes & Sandals",
+    "Shoes & Sandals|Women",
+    "Shoes & Sandals|Women|Street Wear"
+   ],
+   "category_slug": [
+    "shoes-sandals",
+    "shoes-sandals/women",
+    "shoes-sandals/women/street-wear"
+   ],
+   "color": "Gray",
+   "colors": [
+    "Black",
+    "Gray",
+    "Pink"
+   ],
+   "ec_price": 149.99,
+   "title": "UrbanStride"
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_7",
+   "sku": "ADSTW_08CA_GY_7",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 7",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_7",
+   "variant_size": "7",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_7"
+   ]
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_8",
+   "sku": "ADSTW_08CA_GY_8",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 8",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_8",
+   "variant_size": "8",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_8"
+   ]
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_9",
+   "sku": "ADSTW_08CA_GY_9",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 9",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_9",
+   "variant_size": "9",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_9"
+   ]
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_10",
+   "sku": "ADSTW_08CA_GY_10",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 10",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_10",
+   "variant_size": "10",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_10"
+   ]
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_5",
+   "sku": "ADSTW_08CA_GY_5",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 5",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_5",
+   "variant_size": "5",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_5"
+   ]
+  },
+  {
+   "documentId": "variant://ADSTW_08CA_GY_6",
+   "sku": "ADSTW_08CA_GY_6",
+   "permanentid": "ADSTW_08CA_GY",
+   "title": "UrbanStride - Gray - 6",
+   "objecttype": "Variant",
+   "ec_product_id": "ADSTW_08CA_GY",
+   "ec_item_group_id": "ADSTW_08CA",
+   "ec_variant_id": "ADSTW_08CA_GY_6",
+   "variant_size": "6",
+   "ec_available_items": [
+    "ADSTW_08CA_GY_6"
+   ]
+  },
+  {
+   "documentId": "product://VFWSM_8771_MC",
+   "special_features": "Quick-Dry Fabric",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Men/Water Shoes/VFWSM_8771_MC/b69dd1ae9a2b_top_left.webp"
+   ],
+   "variant_sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "ec_rating": 3.4,
+   "promo_price_wave_master": 15.99,
+   "environmental_impact": "Sustainable Production",
+   "shoe_type": "Quick-Dry Water Shoes",
+   "durability": "Tear-Resistant",
+   "permanentid": "VFWSM_8771_MC",
+   "promo_price_rider": 18.99,
+   "sole_type": "Contoured Sole",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-2",
+   "items_included": "Pair of Water Shoes;Mesh Storage Pouch",
+   "ec_brand": "VIFUUR",
+   "objecttype": "Product",
+   "water_resistance": "Splash-Proof",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Water Sport Apparel",
+   "material": "Quick-Dry Polyester",
+   "promo_price_chaser": 17.99,
+   "certification": "CE Certified;Eco-Friendly Materials",
+   "style": "Minimalist",
+   "use_case": "Beachwear",
+   "adjustability": "Stretchable Upper",
+   "ec_product_id": "VFWSM_8771_MC",
+   "breathability": "Lightweight Design",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Men/Water Shoes/VFWSM_8771_MC/b69dd1ae9a2b_top_left.webp"
+   ],
+   "flexibility": "Multi-Directional Flex",
+   "markets": [
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Men",
+   "weight": "0.5 lbs",
+   "safety_features": "Padded Interior",
+   "ec_item_group_id": "VFWSM_8771",
+   "drainage_system": "Advanced Drainage Design",
+   "warranty": "6 months defect warranty",
+   "ec_promo_price": 19.99,
+   "product_size": "7;8;9;10;11;12",
+   "toe_protection": "Padded Toe Area",
+   "gender": "Men",
+   "ec_name": "WaveGlide",
+   "ec_description": "<h2>WaveGlide</h2><p>Introducing the ultimate water shoe for men, the <strong>WaveGlide</strong>. Perfect for all your aquatic adventures, these quick-dry shoes combine advanced technology with superior comfort. Featuring a <em>Stretchable Upper</em> and <em>Multi-Directional Flex</em>, these shoes adapt to your movements, ensuring a snug and comfortable fit. The <em>Advanced Drainage Design</em> allows water to escape quickly, while the lightweight and tear-resistant materials ensure durability.</p><p><strong>Key Features:</strong></p><ul><li><strong>Quick-Dry Polyester</strong> for rapid drying</li><li><strong>Contoured Sole</strong> for optimal support and comfort</li><li><strong>Padded Toe Area</strong> for enhanced protection</li><li><strong>CE Certified</strong> and made from <strong>Eco-Friendly Materials</strong></li><li>Includes a handy <strong>Mesh Storage Pouch</strong></li><li>Available in multiple colors and sizes to suit your style</li></ul><p>Whether you're at the beach or enjoying water sports, the <strong>WaveGlide</strong> is your ideal companion. Enjoy the perfect blend of style, comfort, and performance for an unbeatable price!</p>",
+   "ec_shortdesc": "Explore the waters with WaveGlide men's water shoes! These quick-dry, durable shoes ensure comfort and flexibility on every adventure. Ideal for any water sports activity.",
+   "ec_category": [
+    "Shoes & Sandals",
+    "Shoes & Sandals|Men",
+    "Shoes & Sandals|Men|Water Shoes"
+   ],
+   "category_slug": [
+    "shoes-sandals",
+    "shoes-sandals/men",
+    "shoes-sandals/men/water-shoes"
+   ],
+   "color": "Multi-Colored",
+   "colors": [
+    "Multi-Colored",
+    "Blue"
+   ],
+   "ec_price": 24.99,
+   "title": "WaveGlide"
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_8",
+   "sku": "VFWSM_8771_MC_8",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 8",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_8",
+   "variant_size": "8",
+   "ec_available_items": [
+    "VFWSM_8771_MC_8"
+   ]
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_9",
+   "sku": "VFWSM_8771_MC_9",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 9",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_9",
+   "variant_size": "9",
+   "ec_available_items": [
+    "VFWSM_8771_MC_9"
+   ]
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_7",
+   "sku": "VFWSM_8771_MC_7",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 7",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_7",
+   "variant_size": "7",
+   "ec_available_items": [
+    "VFWSM_8771_MC_7"
+   ]
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_12",
+   "sku": "VFWSM_8771_MC_12",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 12",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_12",
+   "variant_size": "12",
+   "ec_available_items": [
+    "VFWSM_8771_MC_12"
+   ]
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_10",
+   "sku": "VFWSM_8771_MC_10",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 10",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_10",
+   "variant_size": "10",
+   "ec_available_items": [
+    "VFWSM_8771_MC_10"
+   ]
+  },
+  {
+   "documentId": "variant://VFWSM_8771_MC_11",
+   "sku": "VFWSM_8771_MC_11",
+   "permanentid": "VFWSM_8771_MC",
+   "title": "WaveGlide - Multi-Colored - 11",
+   "objecttype": "Variant",
+   "ec_product_id": "VFWSM_8771_MC",
+   "ec_item_group_id": "VFWSM_8771",
+   "ec_variant_id": "VFWSM_8771_MC_11",
+   "variant_size": "11",
+   "ec_available_items": [
+    "VFWSM_8771_MC_11"
+   ]
+  },
+  {
+   "documentId": "product://TVSDLM_33D5_GY",
+   "special_features": "Odor-Resistant",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Men/Sandals/TVSDLM_33D5_GY/b846c87878ec_bottom_right.webp"
+   ],
+   "variant_sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "ec_rating": 3.0,
+   "heel_height": "1 inch",
+   "promo_price_wave_master": 63.99,
+   "environmental_impact": "Low Carbon Manufacturing",
+   "durability": "Tear-Resistant",
+   "permanentid": "TVSDLM_33D5_GY",
+   "promo_price_rider": 75.99,
+   "sole_type": "Non-Slip Sole",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/aa-8-6",
+   "items_included": "Pair of Sandals;Extra Straps",
+   "ec_brand": "Teva",
+   "objecttype": "Product",
+   "water_resistance": "Waterproof",
+   "shopify_taxonomy": "Apparel & Accessories > Shoes > Sandals",
+   "material": "Synthetic",
+   "promo_price_chaser": 71.99,
+   "certification": "ASTM Approved;Durability Tested",
+   "style": "Outdoor",
+   "use_case": "Hiking",
+   "adjustability": "Velcro Straps",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "arch_support": "High Arch",
+   "portability": "Travel-Friendly",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Men/Sandals/TVSDLM_33D5_GY/b846c87878ec_bottom_right.webp"
+   ],
+   "markets": [
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Hikers",
+   "weight": "Medium Weight",
+   "safety_features": "Impact-Resistant Sole",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "warranty": "2 years sole warranty",
+   "ec_promo_price": 79.99,
+   "product_size": "10",
+   "sandal_type": "Hiking Sandals",
+   "gender": "Men",
+   "ec_name": "HikeDefender",
+   "ec_description": "<h1>HikeDefender Sandals</h1><p>Explore the great outdoors with confidence in our HikeDefender Sandals, designed specifically for men who seek adventure and durability. Available in sleek black and stylish gray, these hiking sandals feature adjustable Velcro straps for a personalized fit and high arch support to keep you comfortable on rugged trails. Made from synthetic material with a non-slip, impact-resistant sole, HikeDefender Sandals are both waterproof and odor-resistant, ensuring your feet stay dry and fresh all day long.</p><p><b>Key Features:</b></p><ul><li>Tear-Resistant and Durability Tested</li><li>Designed for Hikers</li><li>1-inch Heel Height</li><li>Medium Weight for Enhanced Portability</li><li>Waterproof and Odor-Resistant</li><li>Non-Slip Sole for Secure Traction</li><li>Low Carbon Manufacturing for Environmental Impact</li><li>Comes with Extra Straps</li><li>2-Year Sole Warranty</li></ul><p>The HikeDefender Sandals promise unparalleled comfort and protection, making them the ideal choice for all your hiking adventures.</p>",
+   "ec_shortdesc": "Conquer any trail with HikeDefender Sandals, perfect for outdoor adventure. These durable, waterproof sandals keep you comfortable and secure on rugged terrains.",
+   "ec_category": [
+    "Shoes & Sandals",
+    "Shoes & Sandals|Men",
+    "Shoes & Sandals|Men|Sandals"
+   ],
+   "category_slug": [
+    "shoes-sandals",
+    "shoes-sandals/men",
+    "shoes-sandals/men/sandals"
+   ],
+   "color": "Gray",
+   "colors": [
+    "Black",
+    "Gray"
+   ],
+   "ec_price": 99.99,
+   "title": "HikeDefender"
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_12",
+   "sku": "TVSDLM_33D5_GY_12",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 12",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_12",
+   "variant_size": "12",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_12"
+   ]
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_8",
+   "sku": "TVSDLM_33D5_GY_8",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 8",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_8",
+   "variant_size": "8",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_8"
+   ]
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_10",
+   "sku": "TVSDLM_33D5_GY_10",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 10",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_10",
+   "variant_size": "10",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_10"
+   ]
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_11",
+   "sku": "TVSDLM_33D5_GY_11",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 11",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_11",
+   "variant_size": "11",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_11"
+   ]
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_9",
+   "sku": "TVSDLM_33D5_GY_9",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 9",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_9",
+   "variant_size": "9",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_9"
+   ]
+  },
+  {
+   "documentId": "variant://TVSDLM_33D5_GY_7",
+   "sku": "TVSDLM_33D5_GY_7",
+   "permanentid": "TVSDLM_33D5_GY",
+   "title": "HikeDefender - Gray - 7",
+   "objecttype": "Variant",
+   "ec_product_id": "TVSDLM_33D5_GY",
+   "ec_item_group_id": "TVSDLM_33D5",
+   "ec_variant_id": "TVSDLM_33D5_GY_7",
+   "variant_size": "7",
+   "ec_available_items": [
+    "TVSDLM_33D5_GY_7"
+   ]
+  },
+  {
+   "documentId": "product://RFSDLW_F161_MC",
+   "special_features": "Stylish Straps",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Women/Sandals/RFSDLW_F161_MC/134aa12ae814_top_left.webp"
+   ],
+   "variant_sizes": [
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "ec_rating": 3.8,
+   "heel_height": "Flat Heel",
+   "promo_price_wave_master": 23.99,
+   "environmental_impact": "Non-Toxic Coatings",
+   "durability": "UV-Resistant",
+   "permanentid": "RFSDLW_F161_MC",
+   "promo_price_rider": 28.49,
+   "sole_type": "Flexible Sole",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/aa-8-6",
+   "items_included": "Pair of Sandals",
+   "ec_brand": "Reef",
+   "objecttype": "Product",
+   "water_resistance": "Saltwater-Resistant",
+   "shopify_taxonomy": "Apparel & Accessories > Shoes > Sandals",
+   "material": "Rubber",
+   "promo_price_chaser": 26.99,
+   "certification": "Eco-Friendly Materials",
+   "style": "Bohemian",
+   "closure_type": "Slip-On",
+   "toe_design": "Open Toe",
+   "use_case": "Beachwear",
+   "adjustability": "Slip-On",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "breathability": "Quick-Dry Straps",
+   "arch_support": "Minimal Support",
+   "portability": "Easy to Pack",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Shoes & Sandals/Women/Sandals/RFSDLW_F161_MC/134aa12ae814_top_left.webp"
+   ],
+   "markets": [
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Beachgoers",
+   "weight": "Lightweight",
+   "safety_features": "Quick-Dry Materials",
+   "ec_item_group_id": "RFSDLW_F161",
+   "warranty": "1 year limited warranty",
+   "ec_promo_price": 29.99,
+   "product_size": "6",
+   "sandal_type": "Slide Sandals",
+   "gender": "Women",
+   "ec_name": "Radiant Glide",
+   "ec_description": "<p>Step into effortless comfort and style with the Radiant Glide sandals. Designed specifically for women, these slide sandals combine elegance with functionality, making them perfect for any beachgoer. Featuring quick-dry, eco-friendly materials and lightweight construction, these sandals will keep up with your active lifestyle. The flexible sole and minimal arch support ensure a comfortable walk, while the stylish and UV-resistant straps add a touch of bohemian charm. Available in attractive silver and vibrant multi-colored options, the Radiant Glide is your go-to choice for versatile beachwear. Slip them on and enjoy the durable, non-toxic, and saltwater-resistant design, all backed by a 1-year limited warranty.</p>",
+   "ec_shortdesc": "Step up your beachwear game with Radiant Glide sandals! These quick-dry, eco-friendly slide sandals for women offer style, comfort, and a saltwater-resistant design.",
+   "ec_category": [
+    "Shoes & Sandals",
+    "Shoes & Sandals|Women",
+    "Shoes & Sandals|Women|Sandals"
+   ],
+   "category_slug": [
+    "shoes-sandals",
+    "shoes-sandals/women",
+    "shoes-sandals/women/sandals"
+   ],
+   "color": "Multi-Colored",
+   "colors": [
+    "Silver",
+    "Multi-Colored"
+   ],
+   "ec_price": 39.99,
+   "title": "Radiant Glide"
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_7",
+   "sku": "RFSDLW_F161_MC_7",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 7",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_7",
+   "variant_size": "7",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_7"
+   ]
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_9",
+   "sku": "RFSDLW_F161_MC_9",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 9",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_9",
+   "variant_size": "9",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_9"
+   ]
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_10",
+   "sku": "RFSDLW_F161_MC_10",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 10",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_10",
+   "variant_size": "10",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_10"
+   ]
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_8",
+   "sku": "RFSDLW_F161_MC_8",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 8",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_8",
+   "variant_size": "8",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_8"
+   ]
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_6",
+   "sku": "RFSDLW_F161_MC_6",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 6",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_6",
+   "variant_size": "6",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_6"
+   ]
+  },
+  {
+   "documentId": "variant://RFSDLW_F161_MC_5",
+   "sku": "RFSDLW_F161_MC_5",
+   "permanentid": "RFSDLW_F161_MC",
+   "title": "Radiant Glide - Multi-Colored - 5",
+   "objecttype": "Variant",
+   "ec_product_id": "RFSDLW_F161_MC",
+   "ec_item_group_id": "RFSDLW_F161",
+   "ec_variant_id": "RFSDLW_F161_MC_5",
+   "variant_size": "5",
+   "ec_available_items": [
+    "RFSDLW_F161_MC_5"
+   ]
+  },
+  {
+   "documentId": "product://WSLB_CF04_YL",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Surfboards/Longboards/WSLB_CF04_YL/1fb58980f000_bottom_left.webp"
+   ],
+   "ec_rating": 4.4,
+   "promo_price_wave_master": 719.99,
+   "environmental_impact": "Recyclable Components",
+   "durability": "Scratch-Resistant",
+   "permanentid": "WSLB_CF04_YL",
+   "tail_shape": "Pin Tail",
+   "width": "Wide Design",
+   "promo_price_rider": 854.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-5-8-1",
+   "length": "10'0''",
+   "items_included": "Single Fin;Leash;Carry Bag",
+   "ec_brand": "Walden Surfboards",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Surfing > Surfboards > Longboard Surfboards",
+   "material": "Composite",
+   "promo_price_chaser": 809.99,
+   "certification": "Durability Tested;UV-Resistant",
+   "use_case": "Small Waves",
+   "ec_product_id": "WSLB_CF04_YL",
+   "portability": "Easy Carry Handle",
+   "board_type": "Hybrid Longboard",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Surfboards/Longboards/WSLB_CF04_YL/1fb58980f000_bottom_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Beginner Surfers",
+   "weight": "15 lbs",
+   "safety_features": "Protective Coating",
+   "ec_item_group_id": "WSLB_CF04_YL",
+   "fin_system": "Adjustable Fin System",
+   "warranty": "5 years structural warranty",
+   "rocker": "Classic Rocker",
+   "ec_promo_price": 899.99,
+   "thickness": "4 inches",
+   "ec_name": "Wave Rider 10'0'' Hybrid",
+   "ec_description": "Catch your first waves with confidence on the Wave Rider 10'0'' Hybrid. Perfect for beginner surfers, this composite longboard by Walden Surfboards is designed with a classic rocker and a pin tail for stable and smooth rides. Made with recyclable components, this board is scratch-resistant and protected with a UV-resistant coating, ensuring durability under various conditions. The adjustable fin system and wide design offer great maneuverability and control, especially in small waves. Plus, it comes with a single fin, a leash, and a carry bag for easy transport with its convenient carry handle. Enjoy the ocean with the peace of mind knowing your board includes a 5-year structural warranty and is built to last. Ride the waves effortlessly with the Wave Rider 10'0'' Hybrid!",
+   "ec_shortdesc": "Ride the waves with confidence on the Wave Rider 10'0'' Hybrid by Walden Surfboards. Ideal for beginners, this durable surfboard promises stability, control, and eco-friendly design!",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Surfboards",
+    "Skis & Boards|Surfboards|Longboards"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/surfboards",
+    "skis-boards/surfboards/longboards"
+   ],
+   "color": "Yellow",
+   "colors": [
+    "Yellow"
+   ],
+   "ec_price": 1124.99,
+   "title": "Wave Rider 10'0'' Hybrid"
+  },
+  {
+   "documentId": "variant://WSLB_CF04_YL",
+   "title": "Wave Rider 10'0'' Hybrid - Yellow",
+   "ec_product_id": "WSLB_CF04_YL",
+   "objecttype": "Variant",
+   "ec_variant_id": "WSLB_CF04_YL",
+   "ec_available_items": [
+    "WSLB_CF04_YL"
+   ]
+  },
+  {
+   "documentId": "product://CNWSK3_1D58_BL",
+   "stability": "Excellent for Stability",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Water Skis/Trick/CNWSK3_1D58_BL/13f90a87e9d6_bottom_right.webp"
+   ],
+   "ec_rating": 3.7,
+   "promo_price_wave_master": 159.99,
+   "environmental_impact": "Biodegradable Coatings",
+   "durability": "Long-Lasting Materials",
+   "ski_type": "Recreational Trick Skis",
+   "permanentid": "CNWSK3_1D58_BL",
+   "width": "Narrow Design",
+   "promo_price_rider": 189.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-7-5-4-3",
+   "length": "40 inches",
+   "items_included": "Carry Bag;Instruction Manual",
+   "ec_brand": "Connelly",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Towed Water Sports > Water Skiing > Water Skis > Trick Water Skis",
+   "material": "Polyurethane Core",
+   "promo_price_chaser": 179.99,
+   "certification": "Marine Safety Rated",
+   "use_case": "Recreational Trick Skiing",
+   "ec_product_id": "CNWSK3_1D58_BL",
+   "boot_style": "Open-Toe Boot",
+   "portability": "Lightweight Design",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Water Skis/Trick/CNWSK3_1D58_BL/13f90a87e9d6_bottom_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Beginners",
+   "weight": "5 lbs",
+   "safety_features": "Quick-Release Mechanism",
+   "ec_item_group_id": "CNWSK3_1D58",
+   "fin_system": "No-Fin Design",
+   "warranty": "6 months defect warranty",
+   "ec_promo_price": 199.99,
+   "ec_name": "Trickster Glide",
+   "ec_description": "Experience the exhilaration of water trick skiing with the Trickster Glide. Perfectly crafted for beginners, this versatile ski comes in vibrant yellow and blue options to match your style. Engineered with a narrow design for superior stability and balance, and built from lightweight yet durable polyurethane core with biodegradable coatings, the Trickster Glide promises both performance and sustainability. The open-toe boot style provides comfort with a quick-release mechanism for added safety. Conveniently portable with an included carry bag, and complete with an instructional manual to get you started, this ski is certified for marine safety and backed by a 6-month defect warranty. Take your water trick skiing to new heights with the Trickster Glide!",
+   "ec_shortdesc": "Unleash your inner adventurer with the Trickster Glide! Perfect for beginners, this vibrant, eco-friendly water ski offers unmatched stability and comfort. Ready, set, glide!",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Water Skis",
+    "Skis & Boards|Water Skis|Trick"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/water-skis",
+    "skis-boards/water-skis/trick"
+   ],
+   "color": "Blue",
+   "colors": [
+    "Yellow",
+    "Blue"
+   ],
+   "ec_price": 249.99,
+   "title": "Trickster Glide"
+  },
+  {
+   "documentId": "variant://CNWSK3_1D58_BL",
+   "title": "Trickster Glide - Blue",
+   "ec_product_id": "CNWSK3_1D58_BL",
+   "objecttype": "Variant",
+   "ec_variant_id": "CNWSK3_1D58_BL",
+   "ec_available_items": [
+    "CNWSK3_1D58_BL"
+   ]
+  },
+  {
+   "documentId": "product://PELPDD_18EB_GN",
+   "stability": "High for Beginners",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Parts & Accessories/Paddles/PELPDD_18EB_GN/534c241b2dba_top_right.webp"
+   ],
+   "ec_rating": 4.1,
+   "promo_price_wave_master": 79.99,
+   "environmental_impact": "Recyclable",
+   "shaft_shape": "Adjustable Shaft",
+   "blade_shape": "Flat Blade",
+   "permanentid": "PELPDD_18EB_GN",
+   "promo_price_rider": 94.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-7",
+   "length": "Adjustable",
+   "items_included": "Paddle;Adjustment Wrench",
+   "ec_brand": "Pelican",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Paddles & Oars",
+   "material": "Aluminum",
+   "promo_price_chaser": 89.99,
+   "certification": "Durability Tested",
+   "use_case": "Recreational Paddling",
+   "ec_product_id": "PELPDD_18EB_GN",
+   "portability": "Telescoping Handle",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Parts & Accessories/Paddles/PELPDD_18EB_GN/534c241b2dba_top_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Recreational Paddlers",
+   "weight": "Lightweight",
+   "safety_features": "Non-Slip Handle;Smooth Edges",
+   "ec_item_group_id": "PELPDD_18EB",
+   "blade_material": "Plastic",
+   "warranty": "1 year limited warranty",
+   "ec_promo_price": 99.99,
+   "paddle_type": "Two-Piece Paddle",
+   "ec_name": "WaveRider Adjustable Paddle",
+   "ec_description": "Experience the perfect blend of performance and convenience with the WaveRider Adjustable Paddle. Designed specifically for recreational paddlers, this innovative two-piece paddle features a lightweight aluminum shaft and a durable plastic flat blade. The telescoping handle ensures easy portability, while the adjustable length provides a customizable fit for paddlers of all sizes. Safety is paramount with non-slip handles and smooth edges, making it ideal for beginners. Available in vibrant colors such as yellow, green, and white, the WaveRider is not only recyclable but also comes with an adjustment wrench and a 1-year limited warranty. Get ready to enhance your paddling adventures with the ultimate in stability and comfort.",
+   "ec_shortdesc": "Elevate your paddling with the WaveRider Adjustable Paddle. Lightweight, durable, and perfect for all sizes, it's the ideal accessory for any kayaking adventure.",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Parts & Accessories",
+    "Skis & Boards|Parts & Accessories|Paddles"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/parts-accessories",
+    "skis-boards/parts-accessories/paddles"
+   ],
+   "color": "Green",
+   "colors": [
+    "Yellow",
+    "Green",
+    "White"
+   ],
+   "ec_price": 124.99,
+   "title": "WaveRider Adjustable Paddle"
+  },
+  {
+   "documentId": "variant://PELPDD_18EB_GN",
+   "title": "WaveRider Adjustable Paddle - Green",
+   "ec_product_id": "PELPDD_18EB_GN",
+   "objecttype": "Variant",
+   "ec_variant_id": "PELPDD_18EB_GN",
+   "ec_available_items": [
+    "PELPDD_18EB_GN"
+   ]
+  },
+  {
+   "documentId": "product://YGHD_6811_BL",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Hardware/YGHD_6811_BL/40da9fc178dc_bottom_left.webp"
+   ],
+   "lifespan": "Lifetime",
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 31.99,
+   "environmental_impact": "Recyclable Materials",
+   "durability": "Rust-Free",
+   "permanentid": "YGHD_6811_BL",
+   "promo_price_rider": 37.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1",
+   "finish_type": "Polished",
+   "installation_difficulty": "Minimal Tools Needed",
+   "items_included": "Mounting Bracket;Bolts;Assembly Instructions",
+   "ec_brand": "YakGear",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting",
+   "material": "Stainless Steel",
+   "compatibility": "Universal Fit",
+   "promo_price_chaser": 35.99,
+   "certification": "ISO Certified;Durability Tested",
+   "hardware_type": "Mounting Brackets",
+   "use_case": "DIY Repairs",
+   "ec_product_id": "YGHD_6811_BL",
+   "portability": "Compact Design",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Hardware/YGHD_6811_BL/40da9fc178dc_bottom_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Kayak Owners",
+   "weight": "1.0 lbs",
+   "safety_features": "Reinforced Structure",
+   "ec_item_group_id": "YGHD_6811",
+   "warranty": "5 years defect warranty",
+   "ec_promo_price": 39.99,
+   "product_size": "Large",
+   "ec_name": "KayakShield Mount Bracket",
+   "ec_description": "Introducing the KayakShield Mount Bracket, the ultimate solution for kayak owners looking for durable and reliable mounting hardware. Made from high-quality stainless steel, these brackets offer a universal fit, ensuring compatibility with most kayaks. Available in sleek black or vibrant blue, the polished finish and rust-free material ensure longevity and a stylish look on the water. Certified for durability and safety, the KayakShield Mount Bracket boasts a reinforced structure and is constructed from recyclable materials. Installation is a breeze with minimal tools required, making it perfect for DIY repairs. Each package includes the mounting bracket, bolts, and easy-to-follow assembly instructions. With a compact design for easy portability and a 5-year defect warranty, this bracket promises a lifetime of secure and sturdy performance. Upgrade your kayak's setup with the KayakShield Mount Bracket, designed for adventure and built to last.",
+   "ec_shortdesc": "Upgrade your kayak with the KayakShield Mount Bracket. Made from durable stainless steel, this stylish, rust-free bracket ensures easy installation for all kayak lovers.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Hardware"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/hardware"
+   ],
+   "color": "Blue",
+   "colors": [
+    "Black",
+    "Blue"
+   ],
+   "ec_price": 49.99,
+   "title": "KayakShield Mount Bracket"
+  },
+  {
+   "documentId": "variant://YGHD_6811_BL",
+   "title": "KayakShield Mount Bracket - Blue - Large",
+   "ec_product_id": "YGHD_6811_BL",
+   "objecttype": "Variant",
+   "ec_variant_id": "YGHD_6811_BL",
+   "ec_available_items": [
+    "YGHD_6811_BL"
+   ]
+  },
+  {
+   "documentId": "product://RNWB_8FC8_BL",
+   "stability": "Excellent for Control",
+   "tip_shape": "Tapered Tip",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Wakeboards/RNWB_8FC8_BL/00dc0bf125c2_top_right.webp"
+   ],
+   "ec_rating": 3.6,
+   "promo_price_wave_master": 639.99,
+   "environmental_impact": "Eco-Friendly Materials",
+   "durability": "Scratch-Resistant",
+   "permanentid": "RNWB_8FC8_BL",
+   "width": "Wide Design",
+   "promo_price_rider": 759.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-7-4-3",
+   "length": "Adjustable",
+   "items_included": "Repair Kit;Carry Bag",
+   "ec_brand": "Ronix",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Towed Water Sports > Wakeboarding > Wakeboards",
+   "material": "Wood Core",
+   "promo_price_chaser": 719.99,
+   "certification": "TÜV Approved",
+   "use_case": "Advanced Stunts",
+   "ec_product_id": "RNWB_8FC8_BL",
+   "portability": "Durable Construction",
+   "board_type": "Hybrid Wakeboard",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Wakeboards/RNWB_8FC8_BL/00dc0bf125c2_top_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Competitive Athletes",
+   "weight": "8 lbs",
+   "safety_features": "Protective Rails",
+   "ec_item_group_id": "RNWB_8FC8",
+   "fin_system": "Adjustable Fin Setup",
+   "warranty": "Lifetime deck warranty",
+   "rocker": "High Rocker",
+   "ec_promo_price": 799.99,
+   "ec_name": "Eco-Ride High Rocker",
+   "ec_description": "Introducing the Eco-Ride High Rocker, the ultimate hybrid wakeboard designed for competitive athletes aiming to take their performance to the next level. Crafted with a wood core and certified eco-friendly materials, this scratch-resistant wakeboard guarantees durability and sustainability. Available in vibrant green, yellow, and blue colors, it features a high rocker for advanced stunts and an adjustable length to suit your preferences. The wide design and tapered tip enhance control and stability, while the adjustable fin setup offers unparalleled customization. Safety is paramount with protective rails and a repair kit included for peace of mind. The Eco-Ride High Rocker comes with a carry bag for easy transportation and a lifetime deck warranty. Elevate your wakeboarding experience with unmatched performance and eco-conscious construction.",
+   "ec_shortdesc": "Experience next-level wakeboarding with the Eco-Ride High Rocker! This hybrid wakeboard's eco-friendly, durable design and advanced features keep you performing at your peak.",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Wakeboards"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/wakeboards"
+   ],
+   "color": "Blue",
+   "colors": [
+    "Green",
+    "Yellow",
+    "Blue"
+   ],
+   "ec_price": 999.99,
+   "title": "Eco-Ride High Rocker"
+  },
+  {
+   "documentId": "variant://RNWB_8FC8_BL",
+   "title": "Eco-Ride High Rocker - Blue",
+   "ec_product_id": "RNWB_8FC8_BL",
+   "objecttype": "Variant",
+   "ec_variant_id": "RNWB_8FC8_BL",
+   "ec_available_items": [
+    "RNWB_8FC8_BL"
+   ]
+  },
+  {
+   "documentId": "product://SVRMT_EB0E_CL",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Maintenance/SVRMT_EB0E_CL/449fb60416df_bottom_left.webp"
+   ],
+   "application_method": "Spray",
+   "ec_rating": 3.3,
+   "cleaning_supplies": "Algae Remover",
+   "promo_price_wave_master": 27.99,
+   "environmental_impact": "Low VOC;Non-Toxic",
+   "durability": "Extreme Temperature Tolerant",
+   "permanentid": "SVRMT_EB0E_CL",
+   "promo_price_rider": 33.24,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1",
+   "items_included": "Protective Gloves",
+   "ec_brand": "Sevylor Repair",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting",
+   "material": "UV-Resistant Coating",
+   "promo_price_chaser": 31.49,
+   "certification": "UV-Resistant Tested",
+   "use_case": "UV Protection",
+   "ec_product_id": "SVRMT_EB0E_CL",
+   "portability": "Spray Can Design",
+   "maintenance_type": "UV Protection",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Maintenance/SVRMT_EB0E_CL/449fb60416df_bottom_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Advanced Paddlers",
+   "weight": "0.5 lbs",
+   "safety_features": "Easy-to-Clean Spills;Quick-Drying",
+   "ec_item_group_id": "SVRMT_EB0E",
+   "repair_kit_type": "Fiberglass Patching Kit",
+   "warranty": "3 years performance warranty",
+   "ec_promo_price": 34.99,
+   "product_size": "1 Liter",
+   "ec_name": "UVGuard Kayak Protector",
+   "ec_description": "Shield your kayak with the advanced UVGuard Kayak Protector, perfect for dedicated paddlers looking to preserve their gear. This non-toxic, UV-resistant coating is designed to withstand extreme temperatures and environmental conditions, ensuring long-lasting protection. Easy to apply with its convenient spray can design, UVGuard Kayak Protector offers quick-drying and easy-to-clean spills. Each 1-liter spray includes protective gloves for safe application. Certified UV protection technology guarantees a durable barrier against harmful sun rays, while being low in VOC. Trust in its 3 years performance warranty and enjoy your kayaking adventures with peace of mind.",
+   "ec_shortdesc": "Safeguard your kayak with UVGuard Kayak Protector! This non-toxic, UV-resistant spray ensures long-lasting protection against extreme conditions and harmful sun rays.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Maintenance"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/maintenance"
+   ],
+   "color": "Clear",
+   "colors": [
+    "Clear",
+    "White"
+   ],
+   "ec_price": 44.99,
+   "title": "UVGuard Kayak Protector"
+  },
+  {
+   "documentId": "variant://SVRMT_EB0E_CL",
+   "title": "UVGuard Kayak Protector - Clear - 1 Liter",
+   "ec_product_id": "SVRMT_EB0E_CL",
+   "objecttype": "Variant",
+   "ec_variant_id": "SVRMT_EB0E_CL",
+   "ec_available_items": [
+    "SVRMT_EB0E_CL"
+   ]
+  },
+  {
+   "documentId": "product://STBMT_DD6B_BK",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Maintenance/STBMT_DD6B_BK/7f1e3a9a546d_bottom_left.webp"
+   ],
+   "application_method": "Spray",
+   "ec_rating": 3.2,
+   "cleaning_supplies": "Non-Toxic Detergent",
+   "promo_price_wave_master": 19.99,
+   "environmental_impact": "Biodegradable Formulas;Minimal Waste",
+   "durability": "Long-Lasting",
+   "permanentid": "STBMT_DD6B_BK",
+   "promo_price_rider": 23.74,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1",
+   "items_included": "Cleaning Brush;Protective Gloves",
+   "ec_brand": "Star Brite",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting",
+   "material": "Marine-Grade Silicone",
+   "promo_price_chaser": 22.49,
+   "certification": "Non-Toxic;Eco-Friendly",
+   "use_case": "Deep Cleaning",
+   "ec_product_id": "STBMT_DD6B_BK",
+   "portability": "Compact Bottle",
+   "maintenance_type": "Cleaning Supplies",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Maintenance/STBMT_DD6B_BK/7f1e3a9a546d_bottom_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Canoe Enthusiasts",
+   "weight": "Portable",
+   "safety_features": "Child-Safe;Quick-Drying",
+   "ec_item_group_id": "STBMT_DD6B",
+   "warranty": "1 year limited warranty",
+   "ec_promo_price": 24.99,
+   "product_size": "1 Liter",
+   "ec_name": "EcoShine Marine Cleaner",
+   "ec_description": "Experience the ultimate in canoe and kayak maintenance with EcoShine Marine Cleaner. Designed with marine-grade silicone, this all-in-one cleaning solution offers a deep clean while being gentle on the environment. Featuring a non-toxic detergent and biodegradable formulas, you can keep your equipment in pristine condition without harming the ecosystem. Its compact, portable bottle and spray application method ensure convenience and ease of use for any canoe enthusiast. The kit includes a cleaning brush and protective gloves, making your cleaning routine seamless and effective. Certified as non-toxic, eco-friendly, child-safe, and quick-drying, EcoShine Marine Cleaner guarantees a long-lasting shine with minimal waste and maximum safety. Take your watercraft maintenance to the next level with this must-have cleaning supply, complete with a 1-year limited warranty.",
+   "ec_shortdesc": "Keep your kayaks and paddle boards pristine with EcoShine Marine Cleaner. Eco-friendly, non-toxic & easy-to-use, it promises a deep clean and lasting shine. Ideal for outdoor adventure!",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Maintenance"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/maintenance"
+   ],
+   "color": "Black",
+   "colors": [
+    "Red",
+    "Black"
+   ],
+   "ec_price": 34.99,
+   "title": "EcoShine Marine Cleaner"
+  },
+  {
+   "documentId": "variant://STBMT_DD6B_BK",
+   "title": "EcoShine Marine Cleaner - Black - 1 Liter",
+   "ec_product_id": "STBMT_DD6B_BK",
+   "objecttype": "Variant",
+   "ec_variant_id": "STBMT_DD6B_BK",
+   "ec_available_items": [
+    "STBMT_DD6B_BK"
+   ]
+  },
+  {
+   "documentId": "product://SKKP_556F_WH",
+   "stability": "High for Balance",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Sports Kayaks/SKKP_556F_WH/f1baf16a44ef_bottom_right.webp"
+   ],
+   "kayak_type": "Performance Touring Kayak",
+   "ec_rating": 3.7,
+   "promo_price_wave_master": 1599.99,
+   "environmental_impact": "Low Emissions Manufacturing",
+   "durability": "UV-Resistant",
+   "permanentid": "SKKP_556F_WH",
+   "width": "Narrow Design",
+   "promo_price_rider": 1899.99,
+   "speed": "Performance Optimized",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-5-7",
+   "length": "Adjustable",
+   "items_included": "Adjustable Seat",
+   "ec_brand": "Stellar Kayaks",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Kayaks > Slalom Kayaks",
+   "material": "High-Density Polyethylene",
+   "promo_price_chaser": 1799.99,
+   "certification": "Race-Ready Certification",
+   "use_case": "Long-Distance Fitness",
+   "ec_product_id": "SKKP_556F_WH",
+   "portability": "Compact for Travel",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Sports Kayaks/SKKP_556F_WH/f1baf16a44ef_bottom_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Fitness Paddlers",
+   "weight": "35 lbs",
+   "safety_features": "Ergonomic Design",
+   "ec_item_group_id": "SKKP_556F",
+   "warranty": "3 years defect warranty",
+   "seating_capacity": "Solo",
+   "ec_promo_price": 1999.99,
+   "ec_name": "SpeedGlide Fitness Kayak",
+   "ec_description": "Experience the ultimate in performance and durability with the SpeedGlide Fitness Kayak, designed for passionate fitness paddlers seeking long-distance adventures. Crafted from high-density polyethylene, this UV-resistant kayak ensures longevity and resilience in various conditions. Available in striking White, Orange, and Red colors, the SpeedGlide combines style with functionality. Benefit from its ergonomic design, high stability, and performance-optimized speed, all while enjoying the compact portability for easy travel. With an adjustable length, a narrow design, and a 35 lbs weight, this solo performance touring kayak includes an adjustable seat for personalized comfort. Certified race-ready and manufactured with low emissions, the SpeedGlide is your ideal companion for fitness paddling. Plus, it comes with a 3-year defect warranty for added peace of mind.",
+   "ec_shortdesc": "Dominate long distances with the SpeedGlide Fitness Kayak. Experience enhanced performance, high stability, and style in White, Orange, or Red. Perfect for fitness paddlers!",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Kayaks",
+    "Canoes & Kayaks|Kayaks|Sports Kayaks"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/kayaks",
+    "canoes-kayaks/kayaks/sports-kayaks"
+   ],
+   "color": "White",
+   "colors": [
+    "White",
+    "Orange",
+    "Red"
+   ],
+   "ec_price": 2499.99,
+   "title": "SpeedGlide Fitness Kayak"
+  },
+  {
+   "documentId": "variant://SKKP_556F_WH",
+   "title": "SpeedGlide Fitness Kayak - White",
+   "ec_product_id": "SKKP_556F_WH",
+   "objecttype": "Variant",
+   "ec_variant_id": "SKKP_556F_WH",
+   "ec_available_items": [
+    "SKKP_556F_WH"
+   ]
+  },
+  {
+   "documentId": "product://AMKF_045E_RD",
+   "stability": "High",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Folding Kayaks/AMKF_045E_RD/b4778cffbce7_top_right.jpg"
+   ],
+   "storage": "Large",
+   "max_load_capacity": "400 lbs",
+   "ec_rating": 4.4,
+   "promo_price_wave_master": 1200.0,
+   "permanentid": "AMKF_045E_RD",
+   "promo_price_rider": 1425.0,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-5-3",
+   "items_included": "Repair Kit;Storage Bag;Detachable Seat",
+   "ec_brand": "Aqua Marina",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Kayaks > Folding Kayaks",
+   "material": "Double-Wall PVC Fabric",
+   "compatibility": "Standard paddles",
+   "promo_price_chaser": 1350.0,
+   "water_type": "Heavy",
+   "carrying_mechanism": "Roller bag",
+   "certification": "TÜV Approved;ISO Certified",
+   "ec_product_id": "AMKF_045E_RD",
+   "dimension_unfolded": "16 ft x 28 inches",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Folding Kayaks/AMKF_045E_RD/b4778cffbce7_top_right.jpg"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Performance",
+   "weight": "32 lbs",
+   "assembly_time": "~15 minutes",
+   "ec_item_group_id": "AMKF_045E",
+   "warranty": "2 years limited warranty",
+   "seating_capacity": "2 persons",
+   "ec_promo_price": 1500.0,
+   "dimension_folded": "42 inches x 16 inches x 32 inches",
+   "ec_name": "Navigator Folding Kayak",
+   "ec_description": "Discover ultimate performance and convenience with the Navigator Folding Kayak. Designed for heavy water conditions and built with double-wall PVC fabric, this kayak unfolds to an impressive 16 feet while maintaining high stability and a max load capacity of 400 lbs, comfortably seating two. With a quick assembly time of just 15 minutes, it's perfect for enthusiasts ready to hit the waters. Available in striking red or sleek gray, it includes a repair kit, storage bag, and a detachable seat, all fitting easily into a portable roller bag. TÜV approved and ISO certified for quality, the Navigator is your reliable companion for unforgettable water adventures, backed by a 2-year limited warranty.",
+   "ec_shortdesc": "Experience adventure with the Navigator Folding Kayak: a 16-foot, double-wall PVC kayak perfect for heavy water. Quick 15-min assembly and TÜV approved for quality water fun.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Kayaks",
+    "Canoes & Kayaks|Kayaks|Folding Kayaks"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/kayaks",
+    "canoes-kayaks/kayaks/folding-kayaks"
+   ],
+   "color": "Red",
+   "colors": [
+    "Red",
+    "Gray"
+   ],
+   "ec_price": 1880.0,
+   "title": "Navigator Folding Kayak"
+  },
+  {
+   "documentId": "variant://AMKF_045E_RD",
+   "title": "Navigator Folding Kayak - Red",
+   "ec_product_id": "AMKF_045E_RD",
+   "objecttype": "Variant",
+   "ec_variant_id": "AMKF_045E_RD",
+   "ec_available_items": [
+    "AMKF_045E_RD"
+   ]
+  },
+  {
+   "documentId": "product://OTCCC_9961_DR",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Canoes/Classic/OTCCC_9961_DR/e203b136a654_bottom_right.jpg"
+   ],
+   "no_of_people": "2",
+   "traditional_design": "Ribbed Hull",
+   "max_load_capacity": "500 lbs",
+   "ec_rating": 4.4,
+   "promo_price_wave_master": 719.99,
+   "permanentid": "OTCCC_9961_DR",
+   "promo_price_rider": 854.99,
+   "storage_features": "Gear Tie-Down Points;Deck Bungees",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-3",
+   "length": "14 ft",
+   "items_included": "Wooden Paddles;Transport Straps",
+   "ec_brand": "Old Town Canoes",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Canoes",
+   "material": "Fiberglass",
+   "promo_price_chaser": 809.99,
+   "water_type": "Calm Lakes",
+   "hull_shape": "Flat Bottom",
+   "certification": "ISO Certified;Marine-Grade Materials",
+   "ec_product_id": "OTCCC_9961_DR",
+   "portability": "Lightweight Design;Carry Yoke",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Canoes/Classic/OTCCC_9961_DR/e203b136a654_bottom_right.jpg"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Families",
+   "weight": "60 lbs",
+   "ec_item_group_id": "OTCCC_9961",
+   "seating_material": "Wooden Bench Seats",
+   "warranty": "2 years material warranty",
+   "seating_capacity": "Tandem",
+   "ec_promo_price": 899.99,
+   "canoe_type": "Recreational Canoe",
+   "ec_name": "Lakeside Serenity Canoe",
+   "ec_description": "Experience the tranquility of calm lakes with the Lakeside Serenity Canoe, designed for families seeking adventure and relaxation. This recreational canoe, available in stunning Forest Green or Deep Red, offers a lightweight fiberglass construction with a 14 ft length and a flat bottom hull for stability. Equipped with comfortable wooden bench seats and a ribbed hull for a traditional touch, it accommodates two people and supports a maximum load of 500 lbs. The tandem seating capacity ensures fun for two, while the included wooden paddles and transport straps make for easy transportation. Certified with ISO standards and marine-grade materials, the Lakeside Serenity Canoe promises durability and quality, backed by a 2-year material warranty. Gear tie-down points, deck bungees, and a carry yoke complete this versatile, stylish canoe, priced at just $899.99.",
+   "ec_shortdesc": "Paddle into your next family adventure with the Lakeside Serenity Canoe! This 14 ft canoe, with its lightweight fiberglass body and stable hull design, promises unparalleled durability and comfort.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Canoes",
+    "Canoes & Kayaks|Canoes|Classic"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/canoes",
+    "canoes-kayaks/canoes/classic"
+   ],
+   "color": "Deep Red",
+   "colors": [
+    "Forest Green",
+    "Deep Red"
+   ],
+   "ec_price": 1124.99,
+   "title": "Lakeside Serenity Canoe"
+  },
+  {
+   "documentId": "variant://OTCCC_9961_DR",
+   "title": "Lakeside Serenity Canoe - Deep Red",
+   "ec_product_id": "OTCCC_9961_DR",
+   "objecttype": "Variant",
+   "ec_variant_id": "OTCCC_9961_DR",
+   "ec_available_items": [
+    "OTCCC_9961_DR"
+   ]
+  },
+  {
+   "documentId": "product://EDKO_5E66_WH",
+   "stability": "Moderate for speed",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Touring Kayaks/EDKO_5E66_WH/bf95757bda82_bottom_right.webp"
+   ],
+   "no_of_people": "1",
+   "max_load_capacity": "325 lbs",
+   "ec_rating": 5.0,
+   "promo_price_wave_master": 1359.2,
+   "permanentid": "EDKO_5E66_WH",
+   "promo_price_rider": 1614.05,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-5-2",
+   "length": "450 cm",
+   "items_included": "Paddle;Storage hatch",
+   "ec_brand": "Eddyline",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Kayaks > Flatwater Kayaks",
+   "material": "Fiberglass",
+   "compatibility": "Reinforced plastic paddles",
+   "promo_price_chaser": 1529.1,
+   "water_type": "Coastal Areas",
+   "carrying_mechanism": "Front and rear carry points",
+   "certification": "UV-Resistant Certification",
+   "ec_product_id": "EDKO_5E66_WH",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Touring Kayaks/EDKO_5E66_WH/bf95757bda82_bottom_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Fitness Enthusiasts",
+   "weight": "50 lbs",
+   "assembly_time": "10 minutes",
+   "ec_item_group_id": "EDKO_5E66",
+   "warranty": "2 years limited warranty",
+   "seating_capacity": "Solo",
+   "ec_promo_price": 1699.0,
+   "dimension_folded": "40 inches x 15 inches x 30 inches",
+   "ec_name": "AquaNavigator",
+   "ec_description": "<strong>Embark on Your Coastal Adventures with the AquaNavigator</strong><br><br>Experience the ultimate fusion of performance, style, and adventure with the AquaNavigator. Designed exclusively for fitness enthusiasts, this touring kayak is perfect for those eager to explore coastal areas with ease and confidence. <br><br><strong>Key Features:</strong><br>- <strong>Color Options:</strong> Choose between sleek white or vibrant yellow to match your personal style.<br>- <strong>Optimal Length:</strong> With a length of 450 cm, this kayak provides stability and speed for solo paddlers.<br>- <strong>Durable Construction:</strong> Made from high-quality fiberglass and certified UV-resistant, the AquaNavigator is built to last.<br>- <strong>Easy Assembly:</strong> Ready for the water in just 10 minutes, so you can spend more time paddling.<br>- <strong>Convenient Transport:</strong> Equipped with front and rear carry points for effortless transportation.<br>- <strong>Compact Storage:</strong> Folded dimensions of 40 inches x 15 inches x 30 inches make storage a breeze.<br>- <strong>Included Essentials:</strong> Comes with a paddle and a storage hatch for your convenience.<br>- <strong>Load Capacity:</strong> Supports up to 325 lbs, ensuring you can carry all your gear.<br><br>With a perfect balance of speed and stability, and backed by a 2-year limited warranty, the AquaNavigator is your ideal companion for unforgettable coastal journeys. Dive into your next adventure with confidence and style.",
+   "ec_shortdesc": "Explore coastal adventures with the AquaNavigator kayak! High-performance, durable construction, easy assembly & compact storage make it perfect for outdoor enthusiasts. #Kayaks #OutdoorAdventure",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Kayaks",
+    "Canoes & Kayaks|Kayaks|Touring Kayaks"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/kayaks",
+    "canoes-kayaks/kayaks/touring-kayaks"
+   ],
+   "color": "White",
+   "colors": [
+    "White",
+    "Yellow"
+   ],
+   "ec_price": 2130.0,
+   "title": "AquaNavigator"
+  },
+  {
+   "documentId": "variant://EDKO_5E66_WH",
+   "title": "AquaNavigator - White",
+   "ec_product_id": "EDKO_5E66_WH",
+   "objecttype": "Variant",
+   "ec_variant_id": "EDKO_5E66_WH",
+   "ec_available_items": [
+    "EDKO_5E66_WH"
+   ]
+  },
+  {
+   "documentId": "product://ASKS_39A8_BL",
+   "stability": "Moderate (speed-oriented)",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Sea Kayaks/ASKS_39A8_BL/5148e5ed27e0_top_right.jpg"
+   ],
+   "no_of_people": "1",
+   "max_load_capacity": "325 lbs",
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 1279.2,
+   "permanentid": "ASKS_39A8_BL",
+   "promo_price_rider": 1519.05,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-5-9",
+   "items_included": "Paddle;Deck bungees",
+   "ec_brand": "Aqua Sports",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Kayaks > Whitewater Kayaks",
+   "material": "Rotomolded Polyethylene",
+   "compatibility": "Carbon paddles",
+   "promo_price_chaser": 1439.1,
+   "water_type": "Large Lakes",
+   "carrying_mechanism": "Compact wheels",
+   "certification": "ISO Certified",
+   "ec_product_id": "ASKS_39A8_BL",
+   "dimension_unfolded": "15 ft x 24 inches",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Kayaks/Sea Kayaks/ASKS_39A8_BL/5148e5ed27e0_top_right.jpg"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Coastal Explorers",
+   "weight": "45 lbs",
+   "ec_item_group_id": "ASKS_39A8",
+   "warranty": "1 year limited warranty",
+   "seating_capacity": "1 person",
+   "ec_promo_price": 1599.0,
+   "dimension_folded": "33 inches x 10 inches x 25 inches",
+   "ec_name": "Coastal Cruiser Kayak",
+   "ec_description": "Explore the serene beauty of large lakes with the Coastal Cruiser Kayak, designed specifically for solo coastal explorers. Crafted from durable rotomolded polyethylene, this sea kayak combines moderate stability with speed-oriented performance. Available in vibrant yellow and blue colors, it features a compact design with easy-carry wheels for effortless transportation. When unfolded, it measures 15 ft in length and 24 inches in width, offering ample space and a maximum load capacity of 325 lbs. The kayak includes a paddle and deck bungees for secure gear storage. Compatible with carbon paddles and ISO certified, the Coastal Cruiser Kayak ensures a smooth and reliable journey. Backed by a 1-year limited warranty, embark on your next adventure with confidence and style.",
+   "ec_shortdesc": "Dive into adventure with the Coastal Cruiser Kayak! Perfect for solo explorers, this 15 ft high-quality kayak offers stability and performance for large lake travels.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Kayaks",
+    "Canoes & Kayaks|Kayaks|Sea Kayaks"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/kayaks",
+    "canoes-kayaks/kayaks/sea-kayaks"
+   ],
+   "color": "Blue",
+   "colors": [
+    "Yellow",
+    "Blue"
+   ],
+   "ec_price": 2000.0,
+   "title": "Coastal Cruiser Kayak"
+  },
+  {
+   "documentId": "variant://ASKS_39A8_BL",
+   "title": "Coastal Cruiser Kayak - Blue",
+   "ec_product_id": "ASKS_39A8_BL",
+   "objecttype": "Variant",
+   "ec_variant_id": "ASKS_39A8_BL",
+   "ec_available_items": [
+    "ASKS_39A8_BL"
+   ]
+  },
+  {
+   "documentId": "product://CRPD_2C52_GN",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Paddles/CRPD_2C52_GN/ecc6dce8cbf5_top_left.webp"
+   ],
+   "ec_rating": 4.9,
+   "promo_price_wave_master": 79.99,
+   "shaft_shape": "Adjustable Shaft",
+   "blade_shape": "Symmetrical",
+   "permanentid": "CRPD_2C52_GN",
+   "promo_price_rider": 94.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-1-7",
+   "length": "Adjustable",
+   "items_included": "Paddle;Adjustment Wrench",
+   "ec_brand": "Carlisle",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Boating & Rafting > Paddles & Oars",
+   "material": "Aluminum",
+   "promo_price_chaser": 89.99,
+   "certification": "Durability Rated",
+   "use_case": "Fishing",
+   "ec_product_id": "CRPD_2C52_GN",
+   "portability": "Telescoping Handle",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Canoes & Kayaks/Paddles/CRPD_2C52_GN/ecc6dce8cbf5_top_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Intermediate Paddlers",
+   "weight": "2.5 lbs",
+   "ec_item_group_id": "CRPD_2C52_GN",
+   "blade_material": "Plastic",
+   "warranty": "1 year limited warranty",
+   "ec_promo_price": 99.99,
+   "paddle_type": "Adjustable Paddle",
+   "ec_name": "HydroFlex Adjustable Paddle",
+   "ec_description": "Discover the perfect balance of performance and versatility with the HydroFlex Adjustable Paddle, designed specifically for intermediate paddlers. Crafted with a durable aluminum shaft and a lightweight plastic blade, this paddle features a symmetrical blade shape for efficient strokes and a telescoping handle for easy portability. Whether you're fishing or exploring new waters, the HydroFlex offers an adjustable length and shaft, ensuring a customized fit for every adventure. Available in a vibrant green color and certified for durability, this paddle comes with an adjustment wrench for quick modifications. Enjoy peace of mind with a 1-year limited warranty on a paddle built to withstand rigorous use.",
+   "ec_shortdesc": "Unleash your passion for adventure with the HydroFlex Adjustable Paddle. Perfect for intermediate paddlers, it offers a durable aluminum shaft, lightweight plastic blade, and customizable length for efficient, versatile strokes. Enjoy water sports in vibrant green with this high-quality, durable paddle.",
+   "ec_category": [
+    "Canoes & Kayaks",
+    "Canoes & Kayaks|Paddles"
+   ],
+   "category_slug": [
+    "canoes-kayaks",
+    "canoes-kayaks/paddles"
+   ],
+   "color": "Green",
+   "colors": [
+    "Green"
+   ],
+   "ec_price": 124.99,
+   "title": "HydroFlex Adjustable Paddle"
+  },
+  {
+   "documentId": "variant://CRPD_2C52_GN",
+   "title": "HydroFlex Adjustable Paddle - Green",
+   "ec_product_id": "CRPD_2C52_GN",
+   "objecttype": "Variant",
+   "ec_variant_id": "CRPD_2C52_GN",
+   "ec_available_items": [
+    "CRPD_2C52_GN"
+   ]
+  },
+  {
+   "documentId": "product://TSPDLS_24C1_WH",
+   "stability": "High for Beginners",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Paddle Sports/Stand Up Paddleboards/TSPDLS_24C1_WH/eaf9bb44b2cc_bottom_right.webp"
+   ],
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 319.99,
+   "environmental_impact": "Low Carbon Manufacturing",
+   "hull_type": "Planing",
+   "durability": "Impact-Resistant",
+   "permanentid": "TSPDLS_24C1_WH",
+   "width": "34 inches",
+   "promo_price_rider": 379.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-5-2",
+   "deck_features": "Comfortable Handle;Textured Surface",
+   "length": "10 ft",
+   "items_included": "Paddle;Repair Kit;Leash",
+   "ec_brand": "Thurso Surf",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Surfing > Paddleboards",
+   "material": "PVC",
+   "promo_price_chaser": 359.99,
+   "certification": "Durability Tested",
+   "use_case": "Recreational Paddling",
+   "ec_product_id": "TSPDLS_24C1_WH",
+   "portability": "Foldable",
+   "board_type": "Inflatable SUP",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Paddle Sports/Stand Up Paddleboards/TSPDLS_24C1_WH/eaf9bb44b2cc_bottom_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Beginners",
+   "weight": "15 lbs",
+   "safety_features": "Emergency Repair Kit;Leash Attachment",
+   "ec_item_group_id": "TSPDLS_24C1",
+   "fin_system": "Slide-In Fin",
+   "warranty": "2 years material warranty",
+   "ec_promo_price": 399.99,
+   "thickness": "5 inches",
+   "ec_name": "Beginner's Inflatable SUP Adventure",
+   "ec_description": "Dive into the world of paddleboarding with the Beginner's Inflatable SUP Adventure. Designed for beginners, this 10 ft, 15 lbs paddleboard features a durable PVC construction and a planing hull, offering high stability ideal for recreational paddling. Available in vibrant yellow and classic white, it includes thoughtful deck features such as a comfortable handle and a textured surface to ensure a secure grip. With its impact-resistant build, low carbon manufacturing, and slide-in fin system, this SUP guarantees both performance and sustainability. Easy to carry and store thanks to its foldable design, each board comes with a paddle, repair kit, and leash, ensuring you're fully equipped for your next water adventure. Plus, enjoy peace of mind with our 2-year material warranty. Paddle confidently with the Beginner's Inflatable SUP Adventure!",
+   "ec_shortdesc": "Embark on endless water adventures with the Beginner's Inflatable SUP Adventure. This stable 10 ft paddleboard is perfect for recreational paddling. Paddle boards built to last!",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Paddle Sports",
+    "Skis & Boards|Paddle Sports|Stand Up Paddleboards"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/paddle-sports",
+    "skis-boards/paddle-sports/stand-up-paddleboards"
+   ],
+   "color": "White",
+   "colors": [
+    "Yellow",
+    "White"
+   ],
+   "ec_price": 499.99,
+   "title": "Beginner's Inflatable SUP Adventure"
+  },
+  {
+   "documentId": "variant://TSPDLS_24C1_WH",
+   "title": "Beginner's Inflatable SUP Adventure - White",
+   "ec_product_id": "TSPDLS_24C1_WH",
+   "objecttype": "Variant",
+   "ec_variant_id": "TSPDLS_24C1_WH",
+   "ec_available_items": [
+    "TSPDLS_24C1_WH"
+   ]
+  },
+  {
+   "documentId": "product://CBBP_F226_BL",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Parts & Accessories/Backpack/CBBP_F226_BL/2cda301a12fd_bottom_left.webp"
+   ],
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 55.99,
+   "environmental_impact": "Low Emissions Manufacturing",
+   "durability": "Tear-Resistant",
+   "backpack_type": "Paddleboard Carry Backpack",
+   "permanentid": "CBBP_F226_BL",
+   "pockets": "Main Compartment;Side Pockets",
+   "promo_price_rider": 66.49,
+   "capacity": "Adjustable",
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-5-5",
+   "items_included": "Repair Kit;Gear Straps",
+   "ec_brand": "CamelBak",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Surfing > Surfboard Cases & Bags",
+   "material": "Ripstop Polyester",
+   "promo_price_chaser": 62.99,
+   "certification": "CE Compliant;Eco-Friendly",
+   "use_case": "Paddleboard Storage",
+   "ec_product_id": "CBBP_F226_BL",
+   "portability": "Compact Fold",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Parts & Accessories/Backpack/CBBP_F226_BL/2cda301a12fd_bottom_left.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Paddleboarders",
+   "weight": "Lightweight",
+   "safety_features": "Reinforced Seams",
+   "ec_item_group_id": "CBBP_F226",
+   "back_support": "Ventilated Mesh",
+   "warranty": "Replacement Guarantee",
+   "ec_promo_price": 69.99,
+   "ec_name": "PaddlePack Pro",
+   "ec_description": "Meet the PaddlePack Pro, the ultimate paddleboard carry backpack designed for paddleboarders of all levels. Crafted from durable ripstop polyester, this lightweight and tear-resistant backpack ensures your gear stays safe on every adventure. Featuring a ventilated mesh back support, the PaddlePack Pro provides optimal comfort while carrying your board. With its adjustable capacity and compact fold portability, it adapts to your needs effortlessly. Sustainable and eco-friendly, it boasts low emissions manufacturing and is CE compliant. Store your essentials in the main compartment and side pockets, and enjoy the added convenience of a repair kit and gear straps included. Experience the perfect blend of functionality, comfort, and style with the PaddlePack Pro.",
+   "ec_shortdesc": "Experience ultimate convenience with the PaddlePack Pro! This durable, lightweight ripstop polyester paddleboard backpack is designed for comfort, ensuring every outdoor adventure is a breeze.",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Parts & Accessories",
+    "Skis & Boards|Parts & Accessories|Backpack"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/parts-accessories",
+    "skis-boards/parts-accessories/backpack"
+   ],
+   "color": "Blue",
+   "colors": [
+    "Blue",
+    "Green"
+   ],
+   "ec_price": 89.99,
+   "title": "PaddlePack Pro"
+  },
+  {
+   "documentId": "variant://CBBP_F226_BL",
+   "title": "PaddlePack Pro - Blue",
+   "ec_product_id": "CBBP_F226_BL",
+   "objecttype": "Variant",
+   "ec_variant_id": "CBBP_F226_BL",
+   "ec_available_items": [
+    "CBBP_F226_BL"
+   ]
+  },
+  {
+   "documentId": "product://RPCPDLI_652B_BK",
+   "stability": "Balanced for Fishing",
+   "ec_images": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Paddle Sports/Inflatable Stand Up Paddleboards/RPCPDLI_652B_BK/d99267bb8d95_top_right.webp"
+   ],
+   "ec_rating": 3.0,
+   "promo_price_wave_master": 559.99,
+   "environmental_impact": "Sustainable Production",
+   "hull_type": "Planing",
+   "durability": "Impact-Resistant",
+   "permanentid": "RPCPDLI_652B_BK",
+   "width": "34 inches",
+   "promo_price_rider": 664.99,
+   "shopify_taxonomy_code": "gid://shopify/TaxonomyCategory/sg-4-1-5-2",
+   "deck_features": "Bungee Storage System;D-Ring Attachments",
+   "length": "12 ft",
+   "items_included": "Detachable Fins;Hand Pump",
+   "ec_brand": "Red Paddle Co.",
+   "objecttype": "Product",
+   "shopify_taxonomy": "Sporting Goods > Outdoor Recreation > Boating & Water Sports > Surfing > Paddleboards",
+   "material": "Double-Layer Drop-Stitch",
+   "promo_price_chaser": 629.99,
+   "certification": "ISO Certified;Durability Tested",
+   "use_case": "Fishing",
+   "ec_product_id": "RPCPDLI_652B_BK",
+   "portability": "Inflatable Design",
+   "board_type": "Fishing Inflatable SUP",
+   "ec_thumbnails": [
+    "https://images.barca.group/Sports/v2/Skis & Boards/Paddle Sports/Inflatable Stand Up Paddleboards/RPCPDLI_652B_BK/d99267bb8d95_top_right.webp"
+   ],
+   "markets": [
+    "en_us",
+    "es_us",
+    "en_ca",
+    "fr_ca"
+   ],
+   "audience": "Family Users",
+   "weight": "25 lbs",
+   "safety_features": "Safety Valve",
+   "ec_item_group_id": "RPCPDLI_652B",
+   "fin_system": "Dual Fin Setup",
+   "warranty": "1 year limited warranty",
+   "inflation_time": "5 minutes",
+   "ec_promo_price": 699.99,
+   "thickness": "8 inches",
+   "ec_name": "Explorer Fishing Paddleboard",
+   "ec_description": "Experience the water like never before with the Explorer Fishing Paddleboard. Ideal for family users, this inflatable paddleboard is crafted for fishing enthusiasts, equipped with a Planing hull for superior buoyancy and maneuverability. Made from a durable double-layer drop-stitch material, it is both ISO certified and durability tested, ensuring a long-lasting and impact-resistant board. Available in vibrant colors such as yellow, red, and black, it features a balanced stability, bungee storage system, and D-ring attachments for all your fishing gear. The dual fin setup enhances tracking, while the quick 5-minute inflation time ensures you're ready to go in no time. Included detachable fins and a hand pump make for easy setup and portability. Environmentally conscious, this board is produced sustainably and includes safety features like a safety valve. Measuring 12 ft in length, 34 inches in width, and 8 inches in thickness, it provides a stable platform for casting and reeling. Backed by a 1-year limited warranty, the Explorer Fishing Paddleboard is your go-to for a memorable fishing adventure on any water surface.",
+   "ec_shortdesc": "Inflate your adventure with the Explorer Fishing Paddleboard. Perfect for family outings, it's a durable, high-quality inflatable paddleboard geared for fishing enthusiasts.",
+   "ec_category": [
+    "Skis & Boards",
+    "Skis & Boards|Paddle Sports",
+    "Skis & Boards|Paddle Sports|Inflatable Stand Up Paddleboards"
+   ],
+   "category_slug": [
+    "skis-boards",
+    "skis-boards/paddle-sports",
+    "skis-boards/paddle-sports/inflatable-stand-up-paddleboards"
+   ],
+   "color": "Black",
+   "colors": [
+    "Yellow",
+    "Red",
+    "Black"
+   ],
+   "ec_price": 874.99,
+   "title": "Explorer Fishing Paddleboard"
+  },
+  {
+   "documentId": "variant://RPCPDLI_652B_BK",
+   "title": "Explorer Fishing Paddleboard - Black",
+   "ec_product_id": "RPCPDLI_652B_BK",
+   "objecttype": "Variant",
+   "ec_variant_id": "RPCPDLI_652B_BK",
+   "ec_available_items": [
+    "RPCPDLI_652B_BK"
+   ]
+  }
+ ]
+}
