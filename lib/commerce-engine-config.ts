@@ -16,6 +16,15 @@ import {
   defineProductView,
   ContextState,
 } from "@coveo/headless-react/ssr-commerce";
+import { RecommendationSlot, recommendationSlots } from "./recommendations";
+
+// One recommendations controller per slot declared in lib/recommendations.ts.
+const recommendationControllers = Object.fromEntries(
+  Object.entries(recommendationSlots).map(([key, slotId]) => [
+    key,
+    defineRecommendations({ options: { slotId: slotId! } }),
+  ]),
+) as Record<RecommendationSlot, ReturnType<typeof defineRecommendations>>;
 
 export const defaultContext: {
   language: string;
@@ -56,15 +65,6 @@ export default {
     sort: defineSort(),
     pagination: definePagination(),
     productView: defineProductView(),
-    alsoBoughtCart: defineRecommendations({
-      options: {
-        slotId: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_ALSO_BOUGHT_CART!,
-      },
-    }),
-    mostPurchasedHome: defineRecommendations({
-      options: {
-        slotId: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_MOST_PURCHASED_HOME!,
-      },
-    }),
+    ...recommendationControllers,
   },
 } satisfies CommerceEngineDefinitionOptions;

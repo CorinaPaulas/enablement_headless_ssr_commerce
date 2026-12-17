@@ -1,11 +1,11 @@
 .carousel {
-  padding: 1rem;
+  padding: 0.5rem 0;
 }
 
 .headline {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .carouselContainer {
@@ -20,12 +20,12 @@
 
 .productCard {
   flex: 0 0 auto;
-  width: min(80vw, 280px);
+  width: min(60vw, 200px);
   scroll-snap-align: start;
 }
 
 @media (min-width: 768px) {
   .productCard {
-    width: 280px;
+    width: 200px;
   }
 }

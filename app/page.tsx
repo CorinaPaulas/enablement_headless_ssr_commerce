@@ -1,5 +1,5 @@
-import { RecommendationProvider, SearchProvider } from "@/components/providers/providers";
-import MostPurchasedRecommendations from "@/components/recommendations/most-purchased";
+import { SearchProvider } from "@/components/providers/providers";
+import RecommendationSlots from "@/components/recommendations/recommendation-slots";
 import ParameterManager from "@/components/parameter-manager";
 import ProductList from "@/components/product-list";
 import Sort from "@/components/sort";
@@ -12,28 +12,17 @@ export default async function Home({ searchParams }: { searchParams: Promise<URL
   const { deserialize } = buildParameterSerializer();
   const urlParameters = deserialize(await searchParams);
 
-  // Recommendations carousel at the top, followed by the full catalog (empty-query search) below it.
-  const [recommendations, catalog] = await Promise.all([
-    fetchCoveoStaticState("recommendationEngineDefinition", {
-      recommendationsSlots: ["mostPurchasedHome"],
-      url: "https://sports.barca.group",
-    }),
-    fetchCoveoStaticState("searchEngineDefinition", {
-      urlParameters,
-      url: "https://sports.barca.group",
-    }),
-  ]);
+  // Full catalog (empty-query search), shown below the recommendations.
+  const catalog = await fetchCoveoStaticState("searchEngineDefinition", {
+    urlParameters,
+    url: "https://sports.barca.group",
+  });
 
   return (
     <div className="space-y-6">
       <h2 className="text-3xl font-bold text-gray-900">Welcome to our commerce store</h2>
 
-      <RecommendationProvider
-        staticState={recommendations.staticState}
-        navigatorContext={recommendations.navigatorContext.marshal}
-      >
-        <MostPurchasedRecommendations />
-      </RecommendationProvider>
+      <RecommendationSlots slots={["mostPurchasedHome"]} url="https://sports.barca.group" />
 
       <SearchProvider staticState={catalog.staticState} navigatorContext={catalog.navigatorContext.marshal}>
         <ParameterManager url={catalog.navigatorContext.location} />

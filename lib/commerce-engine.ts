@@ -2,6 +2,7 @@
 
 import { defineCommerceEngine } from "@coveo/headless-react/ssr-commerce";
 import engineConfig from "./commerce-engine-config";
+import { RecommendationSlot } from "./recommendations";
 
 export const engineDefinition = defineCommerceEngine(engineConfig);
 
@@ -20,7 +21,7 @@ export const allEngineDefinitions = {
 };
 
 export type AvailableCommerceEngineDefinitions = keyof typeof allEngineDefinitions;
-export type AvailableRecommendationsSlots = ["alsoBoughtCart", "mostPurchasedHome"];
+export type AvailableRecommendationsSlots = readonly RecommendationSlot[];
 export type AvailableStaticState<Definition extends AvailableCommerceEngineDefinitions> =
   ReturnType<(typeof engineDefinition)[Definition]["fetchStaticState"]> extends Promise<infer R> ? R : never;
 
@@ -37,6 +38,4 @@ export const {
   useSort,
   usePagination,
   useProductView,
-  useAlsoBoughtCart,
-  useMostPurchasedHome,
 } = engineDefinition.controllers;

@@ -6,9 +6,11 @@ import AddToCartButton from "./cart/add-to-cart-button";
 export interface ProductButtonWithImageProps {
   methods: Omit<Recommendations, "state" | "subscribe"> | Omit<ProductList, "state" | "subscribe"> | undefined;
   product: Product;
+  /** Smaller card for carousels: shorter image, no description. */
+  compact?: boolean;
 }
 
-export default function ProductButtonWithImage({ methods, product }: ProductButtonWithImageProps) {
+export default function ProductButtonWithImage({ methods, product, compact = false }: ProductButtonWithImageProps) {
   const router = useRouter();
 
   const onProductClick = (product: Product) => {
@@ -29,24 +31,28 @@ export default function ProductButtonWithImage({ methods, product }: ProductButt
             alt={product.ec_name!}
             width={250}
             height={250}
-            className="object-contain h-48 w-full"
+            className={`object-contain w-full ${compact ? "h-28" : "h-48"}`}
           />
         </button>
       </div>
 
       {/* Product info section */}
-      <div className="p-4 flex-grow flex flex-col">
+      <div className={`flex-grow flex flex-col ${compact ? "p-3" : "p-4"}`}>
         {/* Product name */}
-        <h3 className="font-semibold text-lg mb-1 line-clamp-2">
+        <h3 className={`font-semibold mb-1 line-clamp-2 ${compact ? "text-sm" : "text-lg"}`}>
           {product.ec_name} <span className="text-sm text-gray-600">({product.ec_brand})</span>
         </h3>
 
         {/* Product description */}
-        {product.ec_description && <p className="text-sm text-gray-600 mb-3 line-clamp-5">{product.ec_description}</p>}
+        {!compact && product.ec_description && (
+          <p className="text-sm text-gray-600 mb-3 line-clamp-5">{product.ec_description}</p>
+        )}
 
         {/* Price and add to cart section */}
-        <div className="mt-auto pt-3 border-t border-gray-100 flex justify-between items-center">
-          <span className="font-bold text-lg text-blue-900">${product.ec_price}</span>
+        <div
+          className={`mt-auto border-t ${compact ? "pt-2" : "pt-3"} border-gray-100 flex justify-between items-center`}
+        >
+          <span className={`font-bold text-blue-900 ${compact ? "text-sm" : "text-lg"}`}>${product.ec_price}</span>
           <AddToCartButton product={product} methods={methods} />
         </div>
       </div>

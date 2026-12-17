@@ -6,6 +6,7 @@ import CartLink from "@/components/cart/cart-link";
 import Image from "next/image";
 import { fetchCoveoStaticState } from "@/lib/fetch-coveo-static-state";
 import { MockServerCartProvider } from "@/components/providers/providers";
+import { listings } from "@/lib/listings";
 
 export const metadata = {
   title: "Headless SSR examples",
@@ -38,24 +39,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 </div>
 
                 <nav className="hidden md:flex items-center space-x-8">
-                  <Link
-                    href="/listing/paddleboards"
-                    className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
-                  >
-                    Paddleboards
-                  </Link>
-                  <Link
-                    href="/listing/kayaksncanoes"
-                    className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
-                  >
-                    Kayaks & Canoes
-                  </Link>
-                  <Link
-                    href="/listing/ski-accessories"
-                    className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
-                  >
-                    Ski Accessories
-                  </Link>
+                  {listings.map(({ slug, label }) => (
+                    <Link
+                      key={slug}
+                      href={`/listing/${slug}`}
+                      className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
+                    >
+                      {label}
+                    </Link>
+                  ))}
                 </nav>
 
                 <div className="flex-1 max-w-md mx-4">

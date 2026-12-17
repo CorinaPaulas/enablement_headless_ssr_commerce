@@ -15,15 +15,15 @@ import { defaultContext } from "./commerce-engine-config";
 const defaultFetchCoveoStaticStateOptions = {
   url: "https://sports.barca.group",
   urlParameters: {},
-  recommendationsSlots: ["mostPurchasedHome"],
-} as const;
+  recommendationsSlots: [] as AvailableRecommendationsSlots,
+};
 
 export async function fetchCoveoStaticState<Definition extends AvailableCommerceEngineDefinitions>(
   definition: Definition,
   options: {
     url?: string;
     urlParameters?: CommerceSearchParameters;
-    recommendationsSlots?: AvailableRecommendationsSlots | readonly string[];
+    recommendationsSlots?: AvailableRecommendationsSlots;
   } = {},
 ): Promise<{
   staticState: AvailableStaticState<Definition>;

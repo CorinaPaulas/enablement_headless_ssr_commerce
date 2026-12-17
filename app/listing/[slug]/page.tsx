@@ -5,10 +5,21 @@ import ProductList from "@/components/product-list";
 import { ListingProvider } from "@/components/providers/providers";
 import Sort from "@/components/sort";
 import { fetchCoveoStaticState } from "@/lib/fetch-coveo-static-state";
+import { buildParameterSerializer } from "@coveo/headless-react/ssr-commerce";
 
-export default async function ListingPage() {
+export default async function ListingPage({
+  params,
+  searchParams,
+}: {
+  params: { slug: string };
+  searchParams: Promise<URLSearchParams>;
+}) {
+  const { deserialize } = buildParameterSerializer();
+  const urlParameters = deserialize(await searchParams);
+
   const { staticState, navigatorContext } = await fetchCoveoStaticState("listingEngineDefinition", {
-    url: "/paddleboards",
+    url: `/${params.slug}`,
+    urlParameters,
   });
 
   return (
