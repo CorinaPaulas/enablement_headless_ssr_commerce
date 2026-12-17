@@ -22,7 +22,7 @@ export default function AddToCartButton({ product, methods }: AddToCartButtonPro
       await addToCart(product);
       // Update Coveo Headless Cart internal state, and send an analytics event
       coveoHeadlessCart.methods?.updateItemQuantity({
-        productId: product.ec_product_id!,
+        productId: (product.ec_product_id ?? product.permanentid)!,
         name: product.ec_name!,
         price: product.ec_price!,
         quantity: 1,

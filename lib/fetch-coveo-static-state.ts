@@ -15,7 +15,7 @@ import { defaultContext } from "./commerce-engine-config";
 const defaultFetchCoveoStaticStateOptions = {
   url: "https://sports.barca.group",
   urlParameters: {},
-  recommendationsSlots: ["mostViewedHome", "mostPurchasedHome"],
+  recommendationsSlots: ["mostPurchasedHome"],
 } as const;
 
 export async function fetchCoveoStaticState<Definition extends AvailableCommerceEngineDefinitions>(
@@ -33,6 +33,9 @@ export async function fetchCoveoStaticState<Definition extends AvailableCommerce
     ...defaultFetchCoveoStaticStateOptions,
     ...options,
   };
+
+  // Coveo matches listings on the absolute page URL, so resolve relative paths (e.g. "/paddleboards") against the view URL.
+  const viewUrl = new URL(url, process.env.NEXT_PUBLIC_COVEO_VIEW_URL || defaultFetchCoveoStaticStateOptions.url).href;
 
   // Sets the navigator context provider to use the newly created `navigatorContext` before fetching the app static state
   const navigatorContext = new NextJsNavigatorContext(headers());
@@ -62,7 +65,7 @@ export async function fetchCoveoStaticState<Definition extends AvailableCommerce
       context: {
         ...defaultContext,
         view: {
-          url,
+          url: viewUrl,
         },
       },
       ...(definition === "recommendationEngineDefinition" && recommendationsToFetch),

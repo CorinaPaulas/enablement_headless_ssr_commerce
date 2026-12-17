@@ -1,11 +1,11 @@
 "use client";
 
-import { useMostViewedHome } from "@/lib/commerce-engine";
+import { useAlsoBoughtCart } from "@/lib/commerce-engine";
 import ProductButtonWithImage from "../product-button-with-image";
 import styles from "./most-viewed.module.css";
 
-export default function MostViewedRecommendations() {
-  const { state, methods } = useMostViewedHome();
+export default function AlsoBoughtRecommendations() {
+  const { state, methods } = useAlsoBoughtCart();
   const products = state.products ?? [];
 
   return (

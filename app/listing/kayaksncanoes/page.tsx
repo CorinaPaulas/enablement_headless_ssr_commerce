@@ -8,7 +8,7 @@ import { fetchCoveoStaticState } from "@/lib/fetch-coveo-static-state";
 
 export default async function ListingPage() {
   const { staticState, navigatorContext } = await fetchCoveoStaticState("listingEngineDefinition", {
-    url: "/toys",
+    url: "/kayaksncanoes",
   });
 
   return (

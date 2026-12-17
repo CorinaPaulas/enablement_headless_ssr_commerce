@@ -39,7 +39,9 @@ async function getCartFromCookies(): Promise<CartItem[]> {
 
     if (!cartCookie) return [];
 
-    return JSON.parse(cartCookie.value) as CartItem[];
+    const parsed = JSON.parse(cartCookie.value) as CartItem[];
+    // Drop malformed entries (e.g. products saved without an id), which buildCart would reject.
+    return Array.isArray(parsed) ? parsed.filter((item) => item?.product?.ec_product_id && item.quantity > 0) : [];
   } catch (error) {
     console.error("Failed to parse cart cookie:", error);
     return [];
@@ -68,17 +70,23 @@ export async function getCartItems(): Promise<CartItem[]> {
 
 export async function addToCart(product: Product, quantity: number = 1): Promise<CartItem[]> {
   const cartItems = await getCartFromCookies();
+  const productId = product.ec_product_id ?? product.permanentid;
 
-  const existingItemIndex = cartItems.findIndex((item) => item.product.ec_product_id === product.ec_product_id);
+  if (!productId) {
+    console.error("Cannot add product without an id to the cart:", product);
+    return cartItems;
+  }
+
+  const existingItemIndex = cartItems.findIndex((item) => item.product.ec_product_id === productId);
 
   if (existingItemIndex >= 0) {
     cartItems[existingItemIndex].quantity += quantity;
   } else {
     const simplifiedProduct = {
-      ec_product_id: product.ec_product_id!,
-      ec_name: product.ec_name!,
-      ec_price: product.ec_price!,
-      ec_images: product.ec_images!,
+      ec_product_id: productId,
+      ec_name: product.ec_name ?? "",
+      ec_price: product.ec_price ?? 0,
+      ec_images: product.ec_images ?? [],
     };
     cartItems.push({ product: simplifiedProduct, quantity });
   }

@@ -22,9 +22,9 @@ export const defaultContext: {
   country: string;
   currency: ContextState["currency"];
 } = {
-  language: "en",
-  country: "US",
-  currency: "USD",
+  language: process.env.NEXT_PUBLIC_COVEO_LANGUAGE || "en",
+  country: process.env.NEXT_PUBLIC_COVEO_COUNTRY || "US",
+  currency: (process.env.NEXT_PUBLIC_COVEO_CURRENCY || "USD") as ContextState["currency"],
 };
 
 export default {
@@ -56,9 +56,9 @@ export default {
     sort: defineSort(),
     pagination: definePagination(),
     productView: defineProductView(),
-    mostViewedHome: defineRecommendations({
+    alsoBoughtCart: defineRecommendations({
       options: {
-        slotId: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_MOST_VIEWED_HOME!,
+        slotId: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_ALSO_BOUGHT_CART!,
       },
     }),
     mostPurchasedHome: defineRecommendations({

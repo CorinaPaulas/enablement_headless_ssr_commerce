@@ -20,7 +20,7 @@ export const allEngineDefinitions = {
 };
 
 export type AvailableCommerceEngineDefinitions = keyof typeof allEngineDefinitions;
-export type AvailableRecommendationsSlots = ["mostViewedHome", "mostPurchasedHome"];
+export type AvailableRecommendationsSlots = ["alsoBoughtCart", "mostPurchasedHome"];
 export type AvailableStaticState<Definition extends AvailableCommerceEngineDefinitions> =
   ReturnType<(typeof engineDefinition)[Definition]["fetchStaticState"]> extends Promise<infer R> ? R : never;
 
@@ -37,6 +37,6 @@ export const {
   useSort,
   usePagination,
   useProductView,
-  useMostViewedHome,
+  useAlsoBoughtCart,
   useMostPurchasedHome,
 } = engineDefinition.controllers;

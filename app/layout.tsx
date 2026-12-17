@@ -39,22 +39,22 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
                 <nav className="hidden md:flex items-center space-x-8">
                   <Link
-                    href="/listing/surf-accessories"
-                    className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
-                  >
-                    Surf Accessories
-                  </Link>
-                  <Link
                     href="/listing/paddleboards"
                     className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
                   >
                     Paddleboards
                   </Link>
                   <Link
-                    href="/listing/toys"
+                    href="/listing/kayaksncanoes"
                     className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
                   >
-                    Toys
+                    Kayaks & Canoes
+                  </Link>
+                  <Link
+                    href="/listing/ski-accessories"
+                    className="text-gray-700 font-medium hover:text-blue-600 transition-colors duration-200"
+                  >
+                    Ski Accessories
                   </Link>
                 </nav>
 
