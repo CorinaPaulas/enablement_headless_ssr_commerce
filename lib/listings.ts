@@ -5,4 +5,5 @@ export const listings = [
   { slug: "paddleboards", label: "Paddleboards" },
   { slug: "kayaksncanoes", label: "Kayaks & Canoes" },
   { slug: "ski-accessories", label: "Ski Accessories" },
+  { slug: "backpacks", label: "Backpacks" },
 ] as const;
