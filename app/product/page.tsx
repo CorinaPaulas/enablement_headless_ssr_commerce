@@ -1,6 +1,7 @@
 import AddToCartButton from "@/components/cart/add-to-cart-button";
 import ProductView from "@/components/product-view";
 import { StandaloneProvider } from "@/components/providers/providers";
+import RecommendationSlots from "@/components/recommendations/recommendation-slots";
 import { fetchCoveoStaticState } from "@/lib/fetch-coveo-static-state";
 import { Product } from "@coveo/headless-react/ssr-commerce";
 import Image from "next/image";
@@ -195,6 +196,15 @@ export default async function ProductPage({ searchParams }: ProductPageProps) {
               <AddToCartButton product={product} size="large" />
             </div>
           </div>
+        </div>
+
+        {/* Product Recommendations Carousel */}
+        <div className="mt-12">
+          <RecommendationSlots
+            slots={["viewedTogetherPdp"]}
+            url="/product"
+            productId={(product.ec_product_id ?? product.permanentid)!}
+          />
         </div>
       </StandaloneProvider>
     </div>

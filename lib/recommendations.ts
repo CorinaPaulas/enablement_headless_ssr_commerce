@@ -5,6 +5,7 @@
 export const recommendationSlots = {
   alsoBoughtCart: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_ALSO_BOUGHT_CART,
   mostPurchasedHome: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_MOST_PURCHASED_HOME,
+  viewedTogetherPdp: process.env.NEXT_PUBLIC_COVEO_SLOT_ID_VIEWED_TOGETHER_PDP,
 } as const;
 
 export type RecommendationSlot = keyof typeof recommendationSlots;
