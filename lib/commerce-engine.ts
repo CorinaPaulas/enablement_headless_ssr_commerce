@@ -39,4 +39,5 @@ export const {
   usePagination,
   useProductView,
   useRecentQueriesList,
+  useBreadcrumbManager,
 } = engineDefinition.controllers;

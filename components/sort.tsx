@@ -2,11 +2,12 @@
 
 import { useState, useRef, useEffect } from "react";
 import { ChevronDownIcon } from "@heroicons/react/24/outline";
-import { useSort } from "@/lib/commerce-engine";
+import { useSort, useSummary } from "@/lib/commerce-engine";
 import { SortBy, SortCriterion } from "@coveo/headless-react/ssr-commerce";
 
 export default function Sort() {
   const sort = useSort();
+  const { state: summaryState } = useSummary();
   const availableSorts = sort.state.availableSorts;
   const [isOpen, setIsOpen] = useState(false);
   const [selectedOption, setSelectedOption] = useState<SortCriterion>(availableSorts[0]);
@@ -23,6 +24,10 @@ export default function Sort() {
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, []);
+
+  if (summaryState.hasError || !summaryState.hasProducts) {
+    return null;
+  }
 
   const handleOptionSelect = (sortCriterion: SortCriterion) => {
     setSelectedOption(sortCriterion);

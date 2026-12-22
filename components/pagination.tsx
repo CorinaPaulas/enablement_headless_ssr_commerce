@@ -1,10 +1,15 @@
 "use client";
 import { ChevronLeftIcon, ChevronRightIcon } from "@heroicons/react/24/outline";
-import { usePagination } from "@/lib/commerce-engine";
+import { usePagination, useSummary } from "@/lib/commerce-engine";
 
 export default function Pagination() {
   const pagination = usePagination();
+  const { state: summaryState } = useSummary();
   const { totalPages, page } = pagination.state;
+
+  if (summaryState.hasError || !summaryState.hasProducts || totalPages <= 1) {
+    return null;
+  }
 
   const getPageNumbers = (): number[] => {
     const pages: number[] = [];
