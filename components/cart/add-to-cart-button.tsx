@@ -9,9 +9,10 @@ import { useMockServerCartService } from "../providers/server-cart-provider";
 export interface AddToCartButtonProps {
   product: Product;
   methods?: Omit<Recommendations, "state" | "subscribe"> | Omit<ProductList, "state" | "subscribe"> | undefined;
+  size?: "small" | "large";
 }
 
-export default function AddToCartButton({ product, methods }: AddToCartButtonProps) {
+export default function AddToCartButton({ product, methods, size = "small" }: AddToCartButtonProps) {
   const { addToCart, isLoading } = useMockServerCartService();
   const coveoHeadlessCart = useCart();
   const [isAdding, setIsAdding] = useState(false);
@@ -20,11 +21,18 @@ export default function AddToCartButton({ product, methods }: AddToCartButtonPro
     setIsAdding(true);
     try {
       await addToCart(product);
+      const effectivePrice =
+        product.ec_promo_price !== null &&
+        product.ec_promo_price !== undefined &&
+        product.ec_promo_price < (product.ec_price ?? 0)
+          ? product.ec_promo_price
+          : product.ec_price!;
+
       // Update Coveo Headless Cart internal state, and send an analytics event
       coveoHeadlessCart.methods?.updateItemQuantity({
         productId: (product.ec_product_id ?? product.permanentid)!,
         name: product.ec_name!,
-        price: product.ec_price!,
+        price: effectivePrice,
         quantity: 1,
       });
 
@@ -36,6 +44,20 @@ export default function AddToCartButton({ product, methods }: AddToCartButtonPro
       setIsAdding(false);
     }
   };
+
+  if (size === "large") {
+    return (
+      <button
+        onClick={handleAddToCart}
+        disabled={isAdding || isLoading}
+        aria-label="Add to cart"
+        className="w-full sm:w-auto bg-blue-600 border border-blue-600 text-white hover:bg-blue-700 hover:border-blue-700 hover:shadow-lg font-semibold rounded-lg transition-all duration-200 ease-in-out flex items-center justify-center cursor-pointer transform hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 disabled:hover:bg-blue-600 disabled:hover:text-white py-3 px-8 text-base shadow-sm"
+      >
+        <ShoppingCartIcon className="h-5 w-5 mr-2" />
+        {isAdding ? "Adding to Cart..." : "Add to Cart"}
+      </button>
+    );
+  }
 
   return (
     <button
