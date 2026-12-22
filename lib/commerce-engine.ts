@@ -38,4 +38,5 @@ export const {
   useSort,
   usePagination,
   useProductView,
+  useRecentQueriesList,
 } = engineDefinition.controllers;
